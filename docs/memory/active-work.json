@@ -1,17 +1,17 @@
 {
-  "task": "iron-sun-rework-first-pass",
+  "task": "iron-sun-pressure-network",
   "phase": "checkpoint",
-  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Local G-drive branch. Slide recovery, Foundry composition, LAN navigation and lobby/rack guidance. 26 headless checks and two local peers passed. No release or score change.",
+  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Local Editor co-op movement and Ion scenario passed in 2 two-process run(s). No release or score change.",
   "topics": [],
   "decisions": [],
   "evidence": [
-    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-rework\\report.md",
+    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-pressure-network\\report.md",
     "G:\\IRON-SUN-Work\\qa\\Review-20261212"
   ],
   "publication": {
     "memory": "Local checkpoint.",
     "game": "Local only."
   },
-  "next_action": "Replace obsolete lean expectations before checking replicated movement. Live arenas, two PCs and rendered UI/model work remain.",
-  "recorded_at": "2026-12-12T09:41:13.388009+00:00"
+  "next_action": "Exercise arena pressure under live co-op play. Live arenas, two PCs and rendered UI/model work remain.",
+  "recorded_at": "2026-12-12T09:48:37.173727+00:00"
 }
