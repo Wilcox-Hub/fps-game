@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-12-rework",
+  "captured_on": "2026-12-12",
+  "source_kind": "live-interview-capture",
+  "scope": "IRON SUN design interview; exact questions, options and original answers.",
+  "completeness": "Live incremental capture. Pending questions and unresolved conflicts are retained explicitly.",
+  "entries": [
+    {
+      "id": "2026-12-12-rework-q1",
+      "question_number": 1,
+      "question": "Q1 — Should we preserve the core of IRON SUN? I recommend keeping co-op arena survival, Progression Run, two weapon slots and shards while reworking the experience around them.",
+      "options": [
+        "Keep the core",
+        "Reconsider the core loop too"
+      ],
+      "question_source": {
+        "kind": "live-game-conversation",
+        "timestamp_utc": "2026-12-12T08:44:05.718000+00:00",
+        "text_sha256": "e31c24208a53311cc2894296a0bf06f3b78a771c9d1d5358255cc92d200e6ee3"
+      },
+      "answer": null,
+      "answer_status": "pending",
+      "answer_source": null,
+      "review": {
+        "status": "pending",
+        "checked_decisions": [
+          "identity-arena-survival",
+          "identity-modes",
+          "combat-pressure",
+          "presentation-ui"
+        ]
+      },
+      "capture": "live"
+    },
+    {
+      "id": "2026-12-12-rework-q2",
+      "question_number": 2,
+      "question": "Q2 — Which improvement should lead the larger rework? I recommend making each arena feel different through enemy teamwork, objectives and cover.",
+      "options": [
+        "Arena variety and enemy teamwork",
+        "Combat and movement feel",
+        "Visuals, menus and player models",
+        "Joining and playing with friends"
+      ],
+      "question_source": {
+        "kind": "live-game-conversation",
+        "timestamp_utc": "2026-12-12T08:44:05.738000+00:00",
+        "text_sha256": "9bbc47d862518c2b5d77f865a4647fc00fda27da7f137a3d89121fba34ec39e4"
+      },
+      "answer": null,
+      "answer_status": "pending",
+      "answer_source": null,
+      "review": {
+        "status": "pending",
+        "checked_decisions": [
+          "identity-arena-survival",
+          "identity-modes",
+          "combat-pressure",
+          "presentation-ui"
+        ]
+      },
+      "capture": "live"
+    }
+  ]
+}
