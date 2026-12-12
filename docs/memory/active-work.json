@@ -1,17 +1,17 @@
 {
-  "task": "iron-sun-arena-teamwork",
+  "task": "iron-sun-friends-veteran",
   "phase": "checkpoint",
-  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Arena teamwork. Six local headless Unreal checks passed including 36,000 plans and 16 arena/party combinations. No release or beta score change.",
+  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Friends, squad and model pass. Local two-client dedicated match and six rendered views each at 1080p, 1440p and 4K passed. No release or score change.",
   "topics": [],
   "decisions": [],
   "evidence": [
-    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-arena-teamwork\\report.md",
+    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-friends-veteran\\report.md",
     "G:\\IRON-SUN-Work\\qa\\Review-20261212"
   ],
   "publication": {
     "memory": "Local checkpoint.",
     "game": "Local only."
   },
-  "next_action": "Exercise arena pressure under live co-op play. Live arenas, two PCs and rendered UI/model work remain.",
-  "recorded_at": "2026-12-12T09:55:35.795183+00:00"
+  "next_action": "Review teammate appearance and live arena pressure on two PCs. Replace remaining prototype meshes. Verify remote connection before release.",
+  "recorded_at": "2026-12-12T19:53:51.002207+00:00"
 }
