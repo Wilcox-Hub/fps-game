@@ -19,11 +19,15 @@
         "timestamp_utc": "2026-12-12T08:44:05.718000+00:00",
         "text_sha256": "e31c24208a53311cc2894296a0bf06f3b78a771c9d1d5358255cc92d200e6ee3"
       },
-      "answer": null,
-      "answer_status": "pending",
-      "answer_source": null,
+      "answer": "Keep the core",
+      "answer_status": "answered",
+      "answer_source": {
+        "kind": "live-game-conversation",
+        "timestamp_utc": "2026-12-12T08:45:26.541000+00:00",
+        "text_sha256": "866e5dc4d1cd22cd1fac484b5bbe4208c34e3ea622e1a8219f55a3706081da24"
+      },
       "review": {
-        "status": "pending",
+        "status": "clear",
         "checked_decisions": [
           "identity-arena-survival",
           "identity-modes",
@@ -48,11 +52,15 @@
         "timestamp_utc": "2026-12-12T08:44:05.738000+00:00",
         "text_sha256": "9bbc47d862518c2b5d77f865a4647fc00fda27da7f137a3d89121fba34ec39e4"
       },
-      "answer": null,
-      "answer_status": "pending",
-      "answer_source": null,
+      "answer": "do all in order. start with 2, then 1, then 4, then 3 pls",
+      "answer_status": "answered",
+      "answer_source": {
+        "kind": "live-game-conversation",
+        "timestamp_utc": "2026-12-12T08:45:26.541000+00:00",
+        "text_sha256": "1f190ffe2a8464630ae40343617507113c4100155ce4c06fa17ea8e00c772892"
+      },
       "review": {
-        "status": "pending",
+        "status": "clear",
         "checked_decisions": [
           "identity-arena-survival",
           "identity-modes",
