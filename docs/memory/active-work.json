@@ -1,17 +1,18 @@
 {
-  "task": "veteran-model-v1",
-  "phase": "checkpoint",
-  "outcome": "First lobby card Veteran modeled on Manny with original armor, helmet, scarf and gear. Four Blender renders. FBX reimport passed at 1.819 m with 89 bones including single root, all vertices weighted, 114173 triangles. No UE runtime changes.",
+  "task": "veteran-signal-animation",
+  "phase": "completed",
+  "outcome": "Rendered Signal, a 10-second Blender animation of Veteran v2 sprinting, sliding, aborting a peek, signaling the blue teammate forward and leaning right to fire. MP4 decoded 240 unique source frames at 720p24 with stereo audio. Separate motion FBX verified by Blender reimport on 89 bones. Staged desert layout. No Unreal integration or gameplay lean change.",
   "topics": [],
   "decisions": [],
   "evidence": [
-    "C:/Users/YaYa/Documents/ChatGPT/FPS-1/Veteran/Veteran.blend",
-    "C:/Users/YaYa/Documents/ChatGPT/FPS-1/Veteran/check.log"
+    "C:/Users/YaYa/Documents/ChatGPT/FPS-1/Veteran/Signal/Iron-Sun-Signal.mp4",
+    "C:/Users/YaYa/Documents/ChatGPT/FPS-1/Veteran/Signal/Signal-source.zip",
+    "C:/Users/YaYa/Documents/ChatGPT/FPS-1/Veteran/Signal/validation.json"
   ],
   "publication": {
-    "memory": "Local checkpoint.",
-    "game": "Local art only."
+    "memory": "Project checkpoint.",
+    "game": "Local animation only."
   },
-  "next_action": "Inspect UE skeleton compatibility, bake materials and test motion and clipping before replacing the Veteran modular parts.",
-  "recorded_at": "2026-12-12T07:10:19.098809+00:00"
+  "next_action": "If used in Unreal, validate retargeting, foot and hand contacts, cape and prop sockets on the runtime rig before adoption.",
+  "recorded_at": "2026-12-12T07:36:35.656279+00:00"
 }
