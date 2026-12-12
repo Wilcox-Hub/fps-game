@@ -1,11 +1,11 @@
 {
-  "task": "iron-sun-pressure-network",
+  "task": "iron-sun-arena-teamwork",
   "phase": "checkpoint",
-  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Local Editor co-op movement and Ion scenario passed in 2 two-process run(s). No release or score change.",
+  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Arena teamwork. Six local headless Unreal checks passed including 36,000 plans and 16 arena/party combinations. No release or beta score change.",
   "topics": [],
   "decisions": [],
   "evidence": [
-    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-pressure-network\\report.md",
+    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-arena-teamwork\\report.md",
     "G:\\IRON-SUN-Work\\qa\\Review-20261212"
   ],
   "publication": {
@@ -13,5 +13,5 @@
     "game": "Local only."
   },
   "next_action": "Exercise arena pressure under live co-op play. Live arenas, two PCs and rendered UI/model work remain.",
-  "recorded_at": "2026-12-12T09:48:37.173727+00:00"
+  "recorded_at": "2026-12-12T09:55:35.795183+00:00"
 }
