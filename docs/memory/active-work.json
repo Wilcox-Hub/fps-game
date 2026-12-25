@@ -1,17 +1,16 @@
 {
-  "task": "iron-sun-friends-veteran",
+  "task": "heavy-brute-gauntlet",
   "phase": "checkpoint",
-  "outcome": "Keep core. Owner order combat and movement, arenas, friends, visuals. Friends, squad and model pass. Local two-client dedicated match and six rendered views each at 1080p, 1440p and 4K passed. No release or score change.",
+  "outcome": "Rebuilt the Heavy fist and split feet from Brute_Turnaround.png and revised the walking pose. Local rendering, gait, weapon, shape and loopback checks passed. No release or scoring change.",
   "topics": [],
   "decisions": [],
   "evidence": [
-    "C:\\Users\\YaYa\\Documents\\Codex\\2026-09-22\\connect-this-github-repo-to-a\\docs\\beta-readiness\\snapshots\\2026-12-12-friends-veteran\\report.md",
-    "G:\\IRON-SUN-Work\\qa\\Review-20261212"
+    "docs/beta-readiness/snapshots/2026-12-24-heavy-gauntlet/report.md"
   ],
   "publication": {
     "memory": "Local checkpoint.",
     "game": "Local only."
   },
-  "next_action": "Review teammate appearance and live arena pressure on two PCs. Replace remaining prototype meshes. Verify remote connection before release.",
-  "recorded_at": "2026-12-12T19:53:51.002207+00:00"
+  "next_action": "Review movement and hit response during unscripted waves. Packaging, crowds and remote latency remain unverified.",
+  "recorded_at": "2026-12-24T17:59:24.749207-08:00"
 }
